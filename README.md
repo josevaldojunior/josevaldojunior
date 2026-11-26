@@ -35,8 +35,8 @@ Software Engineer with 5+ years of experience building, maintaining and moderniz
 ### 📊 GitHub stats · Estatísticas
 
 <div>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=josevaldojunior&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0C1220&title_color=6FA3FF&icon_color=6FA3FF&text_color=E3E9F4"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=josevaldojunior&layout=compact&langs_count=8&hide_border=true&bg_color=0C1220&title_color=6FA3FF&text_color=E3E9F4"/>
+  <img height="180em" src="https://github-readme-stats-jjrsmedeiros-6619.vercel.app/api/stats"/>
+  <img height="180em" src="https://github-readme-stats-jjrsmedeiros-6619.vercel.app/api/top-langs"/>
 </div>
 
 ### 📫 Contact · Contato
