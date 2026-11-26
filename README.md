@@ -4,8 +4,6 @@ Software Engineer with 5+ years of experience building, maintaining and moderniz
 
 🇧🇷 *Olá! Sou Engenheiro de Software Full Stack, com mais de 5 anos desenvolvendo, sustentando e modernizando sistemas corporativos, com especialidade em Java, Spring Boot e Angular e experiência com Node.js, React e Next.js. Já atuei em sistemas fiscais, judiciais, financeiros, educacionais e de gestão, sempre 100% remoto.*
 
-🌐 **Portfolio / Portfólio:** [josevaldojunior.github.io](https://josevaldojunior.github.io)
-
 ### 🚀 Main technologies · Principais tecnologias
 
 <div>
